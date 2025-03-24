@@ -1,5 +1,3 @@
-**How to Use the my-recipe-book Dev Container**
-
 This document outlines the steps to set up and use the development container for the my-recipe-book project. This container provides a consistent and isolated development environment, ensuring that everyone on the team has the same tools and dependencies, regardless of their local operating system.
 
 **Prerequisites:**
