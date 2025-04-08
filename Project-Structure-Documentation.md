@@ -4,13 +4,16 @@
 This project is a recipe management application built with a React frontend and Node.js/Express backend, using MongoDB as the database.
 
 ## Project Structure
+```
 my-recipe-book/
 ├── .devcontainer/ # Development container configuration
 ├── frontend/ # React frontend application
 ├── backend/ # Express backend application
 ├── doc/ # API documentation
 └── docker-compose.yml # Docker composition for all services
+```
 ## Frontend Structure (`/frontend`)
+```
 frontend/
 ├── app/ # Main application code
 ├── public/ # Static files
@@ -21,6 +24,7 @@ frontend/
 ├── tsconfig.json # TypeScript configuration
 ├── vite.config.ts # Vite bundler configuration
 └── react-router.config.ts # Router configuration
+```
 ### Key Frontend Components
 - `app/`: Contains React components, hooks, and business logic
 - `public/`: Static assets like images, fonts, and the index.html
@@ -28,13 +32,14 @@ frontend/
 - `vite.config.ts`: Configuration for the Vite development server and build tools
 
 ## Backend Structure (`/backend`)
+```
 backend/
 ├── src/ # Source code
 ├── tests/ # Test files
 ├── node_modules/ # Dependencies
 ├── Dockerfile.backend # Backend container configuration
 └── package.json # Project dependencies and scripts
-
+```
 ### Key Backend Components
 - `src/`: Contains the Express server code, routes, controllers, and models
 - `tests/`: Unit and integration tests
