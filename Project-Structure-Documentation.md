@@ -40,6 +40,22 @@ backend/
 ├── Dockerfile.backend # Backend container configuration
 └── package.json # Project dependencies and scripts
 ```
+```
+backend/src/
+├── app.js                 # Express app setup & server startup
+├── config/
+│   └── db.js              # Database connection configuration
+├── models/
+│   └── userModel.js       # User schema with UUID generation
+├── repositories/
+│   └── userRepository.js  # Data access for User model
+├── services/
+│   └── userService.js     # Business logic for user operations
+├── controllers/
+│   └── userController.js  # HTTP request handling
+└── routes/
+    └── userRoutes.js      # API route definitions
+```
 ### Key Backend Components
 - `src/`: Contains the Express server code, routes, controllers, and models
 - `tests/`: Unit and integration tests
