@@ -14,3 +14,4 @@ Welcome to the My Recipe Book project wiki! Here you'll find all the documentati
 
 ## Development Guidelines 🛠
 - [API Testing](https://github.com/realYushi/my-recipe-book/wiki/API-Testing) - Guidelines for API testing and documentation
+- [Update Feature Branches After Dev Merge](https://github.com/realYushi/my-recipe-book/wiki/Update-Your-Feature-Branches-%E2%80%90-Important-Changes-Merged-to-Dev) - Instructions for updating feature branches with the latest changes from the `dev` branch. This ensures your feature branch stays synchronized and avoids conflicts.
