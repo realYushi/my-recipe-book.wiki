@@ -1,5 +1,7 @@
 Update Your Feature Branches - Important Changes Merged to Dev
 
+**`make sure your local devlop branch is latest version`**
+
 Please follow these steps to update your branch:
 
 1.  **Switch to Your Feature Branch:**
